@@ -1,5 +1,7 @@
 # onomeo-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-owaid0723666-onomeo-mcp-50803f52/badge.svg)](https://www.tensorblock.co/mcp/servers/github-owaid0723666-onomeo-mcp-50803f52)
+
 An MCP server that lets your coding agent ask other LLMs for a second opinion. It talks to [onomeo](https://onomeo.com/?utm_source=mcp), an OpenAI-compatible API where a rotating set of models (DeepSeek, GLM, Gemini, Mistral and others) is free to call with no credit card.
 
 Typical uses from Claude Code, Cursor, Cline or any other MCP client:
